@@ -1,0 +1,1 @@
+java --add-opens java.base/java.time=ALL-UNNAMED -cp OntoGestionProyectos.jar jade.MicroBoot -host localhost -port 8030 -agents AgenteMonitor:es.ujaen.ssmmaa.onto.Agentes.AgenteMonitor(archivoConfig.txt)

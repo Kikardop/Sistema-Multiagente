@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="OntoGestionProyectos:jar2">
+    <output-path>$PROJECT_DIR$/out/artifacts/OntoGestionProyectos_jar2</output-path>
+    <root id="archive" name="OntoGestionProyectos.jar">
+      <element id="module-output" name="OntoGestionProyectos" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/json/json/20240303/json-20240303.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/libs/jade.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/com/google/errorprone/error_prone_annotations/2.36.0/error_prone_annotations-2.36.0.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/com/google/code/gson/gson/2.12.1/gson-2.12.1.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/com/github/PedroJSanchez/OntoGestionProyectos/v1.2.1/OntoGestionProyectos-v1.2.1.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>

@@ -1,0 +1,12 @@
+AGENTE_INTERFAZ:PericoPintor:es.ujaen.ssmmaa.onto.Agentes.AgenteInterfaz
+
+AGENTE_COORDINADOR:PericoCoordinador:es.ujaen.ssmmaa.onto.Agentes.AgenteCoordinador
+
+AGENTE_RECURSOS:PericoRecursos:es.ujaen.ssmmaa.onto.Agentes.AgenteRecursos
+
+AGENTE_DECISION:PericoDecision:es.ujaen.ssmmaa.onto.Agentes.AgenteDecision
+
+AGENTE_TAREA:PericoAlbañil1:es.ujaen.ssmmaa.onto.Agentes.AgenteTarea
+AGENTE_TAREA:PericoAlbañil2:es.ujaen.ssmmaa.onto.Agentes.AgenteTarea
+AGENTE_TAREA:PericoAlbañil3:es.ujaen.ssmmaa.onto.Agentes.AgenteTarea
+AGENTE_TAREA:PericoAlbañil4:es.ujaen.ssmmaa.onto.Agentes.AgenteTarea
